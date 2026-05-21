@@ -1,3 +1,10 @@
+> **EN:** Final exam for the first iOS course stage: Swift Playground simulating a hardware store inventory (struct, filters, totals). Console output only.
+>
+> *The rest of this README is in Brazilian Portuguese (pt-BR).*
+
+
+---
+
 # Prova Swift — iOS (1ª etapa)
 
 Prova final da **primeira etapa** da matéria de **iOS**, feita em **Swift** no **Playground** (Xcode) para treinar lógica e código — sem interface gráfica, só saída no console.
